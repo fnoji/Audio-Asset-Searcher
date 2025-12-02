@@ -1,0 +1,106 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Main container for the app content */
+.main-container {
+  width: 100%;
+  background-color: #2a2a2a;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header styling */
+h1 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  background: linear-gradient(to right, #646cff, #9089fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Control panel (search, buttons) */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* Input styling */
+input[type="text"] {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 16px;
+  width: 300px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #646cff;
+  outline: none;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Content area (List + Player) */
+.content-area {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.list-section {
+  flex: 1;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 15px;
+  max-height: 70vh;
+  overflow-y: auto;
+  border: 1px solid #333;
+}
+
+.player-section {
+  flex: 1;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #333;
+  position: sticky;
+  top: 20px;
+}
