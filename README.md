@@ -1,4 +1,4 @@
-# AI Audio Asset Manager
+# Audio Asset Searcher
 
 AI-powered tool to manage, transcribe, and analyze audio assets for game development.
 This tool helps you organize your voice lines and sound effects (SFX) by automatically generating metadata using state-of-the-art AI models.
